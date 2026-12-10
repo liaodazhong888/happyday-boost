@@ -1,13 +1,15 @@
+[![reward](https://make.fun/badge/boost-x-daily-20261209-2000/liaodazhong888/happyday-boost/reward.svg)](https://make.fun/bounty/boost-x-daily-20261209-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261209-2000)
+
 # boost-x entry — @larry-stone
 
 Entry for make.fun bounty `boost-x-daily-20261209-2000` (Boost make.fun's newest posts on X).
 
-Four quote posts from @liaodal888, each quoting a different @makefunai post and carrying the play code `makefun-equator-windmill-woodland`:
+Four quote posts from @liaodal888, each quoting a different @makefunai post and carrying the play code `makefun-rutabaga-toucan-minnow`:
 
-- https://x.com/liaodal888/status/2130897101307679172
-- https://x.com/liaodal888/status/2130897535640444929
-- https://x.com/liaodal888/status/2130897898397467011
-- https://x.com/liaodal888/status/2130898236445782419
+- https://x.com/liaodal888/status/2130906115798151595
+- https://x.com/liaodal888/status/2130906449803096119
+- https://x.com/liaodal888/status/2130906776707211466
+- https://x.com/liaodal888/status/2130907127724359941
 
 The program (`main.ts`) just copies `POSTS.json` to the output directory; the entry is the posts themselves. The account's own like of each answered @makefunai post was made from the same @liaodal888 account.
 
